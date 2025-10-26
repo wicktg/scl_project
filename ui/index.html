@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="dark.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="8" y="5" width="24" height="30" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <line x1="12" y1="12" x2="28" y2="12" stroke="currentColor" stroke-width="2"/>
+                        <line x1="12" y1="18" x2="28" y2="18" stroke="currentColor" stroke-width="2"/>
+                        <line x1="12" y1="24" x2="22" y2="24" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <h1>Library Management System</h1>
+                </div>
+                <p class="subtitle">Class 12 Computer Science Project</p>
+            </div>
+        </header>
+
+        <!-- Navigation Menu -->
+        <nav class="nav-menu">
+            <button class="nav-btn active" data-section="dashboard">Dashboard</button>
+            <button class="nav-btn" data-section="books">All Books</button>
+            <button class="nav-btn" data-section="add-book">Add Book</button>
+            <button class="nav-btn" data-section="issue">Issue/Return</button>
+            <button class="nav-btn" data-section="logs">Activity Log</button>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="content-section active">
+                <h2 class="section-title">Dashboard</h2>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-info">
+                            <div class="stat-value">152</div>
+                            <div class="stat-label">Total Books</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">📖</div>
+                        <div class="stat-info">
+                            <div class="stat-value">45</div>
+                            <div class="stat-label">Available</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">📤</div>
+                        <div class="stat-info">
+                            <div class="stat-value">12</div>
+                            <div class="stat-label">Issued</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-info">
+                            <div class="stat-value">8</div>
+                            <div class="stat-label">Active Students</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-section">
+                    <h3>Recently Issued Books</h3>
+                    <div class="recent-list">
+                        <div class="recent-item">
+                            <div class="recent-icon">📘</div>
+                            <div class="recent-info">
+                                <div class="recent-title">Python Programming</div>
+                                <div class="recent-meta">Issued to Rahul Sharma • 2 days ago</div>
+                            </div>
+                        </div>
+                        <div class="recent-item">
+                            <div class="recent-icon">📗</div>
+                            <div class="recent-info">
+                                <div class="recent-title">Data Structures</div>
+                                <div class="recent-meta">Issued to Priya Patel • 5 days ago</div>
+                            </div>
+                        </div>
+                        <div class="recent-item">
+                            <div class="recent-icon">📕</div>
+                            <div class="recent-info">
+                                <div class="recent-title">The Alchemist</div>
+                                <div class="recent-meta">Returned by Amit Kumar • 1 week ago</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- All Books Section -->
+            <section id="books" class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title">All Books</h2>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search books..." class="search-input">
+                        <button class="btn-search">Search</button>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Title</th>
+                                <th>Author</th>
+                                <th>Genre</th>
+                                <th>Quantity</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>To Kill a Mockingbird</td>
+                                <td>Harper Lee</td>
+                                <td>Fiction</td>
+                                <td><span class="badge badge-success">5</span></td>
+                                <td>
+                                    <button class="btn-icon" title="Edit">✏️</button>
+                                    <button class="btn-icon" title="Delete">🗑️</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>1984</td>
+                                <td>George Orwell</td>
+                                <td>Science Fiction</td>
+                                <td><span class="badge badge-warning">2</span></td>
+                                <td>
+                                    <button class="btn-icon" title="Edit">✏️</button>
+                                    <button class="btn-icon" title="Delete">🗑️</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>The Great Gatsby</td>
+                                <td>F. Scott Fitzgerald</td>
+                                <td>Classic</td>
+                                <td><span class="badge badge-success">4</span></td>
+                                <td>
+                                    <button class="btn-icon" title="Edit">✏️</button>
+                                    <button class="btn-icon" title="Delete">🗑️</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>Harry Potter and the Philosopher's Stone</td>
+                                <td>J.K. Rowling</td>
+                                <td>Fantasy</td>
+                                <td><span class="badge badge-success">6</span></td>
+                                <td>
+                                    <button class="btn-icon" title="Edit">✏️</button>
+                                    <button class="btn-icon" title="Delete">🗑️</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Python Programming</td>
+                                <td>John Zelle</td>
+                                <td>Technology</td>
+                                <td><span class="badge badge-danger">0</span></td>
+                                <td>
+                                    <button class="btn-icon" title="Edit">✏️</button>
+                                    <button class="btn-icon" title="Delete">🗑️</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Add Book Section -->
+            <section id="add-book" class="content-section">
+                <h2 class="section-title">Add New Book</h2>
+
+                <form class="form-card">
+                    <div class="form-group">
+                        <label for="book-title">Book Title</label>
+                        <input type="text" id="book-title" placeholder="Enter book title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="book-author">Author Name</label>
+                        <input type="text" id="book-author" placeholder="Enter author name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="book-genre">Genre</label>
+                            <select id="book-genre" required>
+                                <option value="">Select genre</option>
+                                <option value="Fiction">Fiction</option>
+                                <option value="Science Fiction">Science Fiction</option>
+                                <option value="Fantasy">Fantasy</option>
+                                <option value="Classic">Classic</option>
+                                <option value="Technology">Technology</option>
+                                <option value="Romance">Romance</option>
+                                <option value="Mystery">Mystery</option>
+                                <option value="Biography">Biography</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="book-quantity">Quantity</label>
+                            <input type="number" id="book-quantity" placeholder="0" min="0" required>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Add Book</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    </div>
+                </form>
+
+                <div class="info-box">
+                    <strong>Note:</strong> All fields are required. Make sure to enter accurate information before submitting.
+                </div>
+            </section>
+
+            <!-- Issue/Return Section -->
+            <section id="issue" class="content-section">
+                <h2 class="section-title">Issue & Return Books</h2>
+
+                <div class="form-grid">
+                    <!-- Issue Book Form -->
+                    <div class="form-card">
+                        <h3>📤 Issue Book</h3>
+                        <form>
+                            <div class="form-group">
+                                <label for="issue-book-id">Book ID</label>
+                                <input type="number" id="issue-book-id" placeholder="Enter book ID" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="student-name">Student Name</label>
+                                <input type="text" id="student-name" placeholder="Enter student name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="issue-date">Issue Date</label>
+                                <input type="date" id="issue-date" required>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Issue Book</button>
+                        </form>
+                    </div>
+
+                    <!-- Return Book Form -->
+                    <div class="form-card">
+                        <h3>📥 Return Book</h3>
+                        <form>
+                            <div class="form-group">
+                                <label for="return-issue-id">Issue ID</label>
+                                <input type="number" id="return-issue-id" placeholder="Enter issue ID" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="return-date">Return Date</label>
+                                <input type="date" id="return-date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Days Borrowed</label>
+                                <input type="text" value="Calculated automatically" disabled>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Return Book</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Currently Issued Books -->
+                <div class="issued-section">
+                    <h3>Currently Issued Books</h3>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Issue ID</th>
+                                    <th>Book Title</th>
+                                    <th>Student Name</th>
+                                    <th>Issue Date</th>
+                                    <th>Days</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>101</td>
+                                    <td>Python Programming</td>
+                                    <td>Rahul Sharma</td>
+                                    <td>2025-10-24</td>
+                                    <td><span class="badge badge-info">2</span></td>
+                                </tr>
+                                <tr>
+                                    <td>102</td>
+                                    <td>1984</td>
+                                    <td>Priya Patel</td>
+                                    <td>2025-10-21</td>
+                                    <td><span class="badge badge-info">5</span></td>
+                                </tr>
+                                <tr>
+                                    <td>103</td>
+                                    <td>Data Structures</td>
+                                    <td>Amit Kumar</td>
+                                    <td>2025-10-15</td>
+                                    <td><span class="badge badge-warning">11</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Activity Log Section -->
+            <section id="logs" class="content-section">
+                <h2 class="section-title">Activity Log</h2>
+
+                <div class="log-container">
+                    <div class="log-entry">
+                        <div class="log-time">2025-10-26 14:32:15</div>
+                        <div class="log-message">Added book: 'Clean Code' by Robert C. Martin (ID: 11, Qty: 5)</div>
+                    </div>
+                    <div class="log-entry">
+                        <div class="log-time">2025-10-26 14:28:42</div>
+                        <div class="log-message">Issued book: 'Python Programming' (ID: 6) to Rahul Sharma (Issue ID: 101)</div>
+                    </div>
+                    <div class="log-entry">
+                        <div class="log-time">2025-10-26 14:15:30</div>
+                        <div class="log-message">Returned book: 'The Alchemist' (ID: 5) from Sneha Singh (Issue ID: 98)</div>
+                    </div>
+                    <div class="log-entry">
+                        <div class="log-time">2025-10-26 13:55:18</div>
+                        <div class="log-message">Searched books by title: 'Harry Potter'</div>
+                    </div>
+                    <div class="log-entry">
+                        <div class="log-time">2025-10-26 13:42:05</div>
+                        <div class="log-message">Viewed all books</div>
+                    </div>
+                    <div class="log-entry">
+                        <div class="log-time">2025-10-26 13:30:00</div>
+                        <div class="log-message">System started</div>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <strong>Info:</strong> Showing last 20 activity log entries. All actions are automatically logged with timestamps.
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Library Management System | Class 12 Computer Science Project</p>
+            <p>Built with Python, MySQL & Web Technologies</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript for Navigation -->
+    <script>
+        // Navigation functionality
+        const navButtons = document.querySelectorAll('.nav-btn');
+        const contentSections = document.querySelectorAll('.content-section');
+
+        navButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const targetSection = button.getAttribute('data-section');
+
+                // Remove active class from all buttons and sections
+                navButtons.forEach(btn => btn.classList.remove('active'));
+                contentSections.forEach(section => section.classList.remove('active'));
+
+                // Add active class to clicked button and target section
+                button.classList.add('active');
+                document.getElementById(targetSection).classList.add('active');
+            });
+        });
+
+        // Set today's date as default for date inputs
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('issue-date').value = today;
+        document.getElementById('return-date').value = today;
+
+        // Form submission handlers (prevent default for demo)
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Form submitted! In production, this would connect to the Python backend.');
+            });
+        });
+    </script>
+</body>
+</html>

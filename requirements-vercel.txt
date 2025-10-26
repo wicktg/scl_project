@@ -1,0 +1,10 @@
+# Vercel Deployment Requirements
+# Library Management System
+
+# Core Dependencies
+Flask==3.0.0
+flask-cors==4.0.0
+mysql-connector-python==8.2.0
+
+# Vercel Python Runtime
+werkzeug==3.0.1

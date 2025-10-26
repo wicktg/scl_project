@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(dir /S /B \"c:\\Users\\hamma\\OneDrive\\Desktop\\library_management_system\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
